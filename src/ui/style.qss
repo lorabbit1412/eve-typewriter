@@ -1,0 +1,14 @@
+/* 界面样式：取自对方程序的 QSS，字体换成小字号更清晰的 YaHei UI */
+QWidget { font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; color: #30354a; font-size: 12px; }
+QFrame#toolbar { background: #fbf9ff; border: 1px solid #55596e; border-radius: 9px; }
+/* 平时一律白底，只有鼠标悬停才变成浅青 */
+QPushButton { background: #f6f3fb; border: 1px solid #d2cfdf; border-radius: 6px; padding: 5px 9px; }
+QPushButton:hover { background: #d4edef; border-color: #7fbdc5; }
+QPushButton:pressed { background: #bbdce0; border-color: #7fbdc5; }
+QLabel#title { font-weight: bold; background: transparent; }
+QDialog { background: #faf9fd; }
+QPlainTextEdit,QTableWidget,QComboBox,QDoubleSpinBox { background: white; border: 1px solid #d3d0df; border-radius: 5px; padding: 4px; }
+QCheckBox { spacing: 8px; }
+QTabWidget::pane { border: 1px solid #d3d0df; border-radius: 5px; }
+QTabBar::tab { background: #e8e6f0; padding: 8px 20px; }
+QTabBar::tab:selected { background: #d4edef; }

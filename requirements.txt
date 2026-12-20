@@ -1,0 +1,4 @@
+PySide6-Essentials>=6.5
+comtypes>=1.4.0
+uiautomation>=2.0.18
+pypinyin>=0.51.0
